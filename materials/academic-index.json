@@ -1,0 +1,31 @@
+{
+  "subjects": [
+    {
+      "id": "2026-2027-cse-s5-dbms",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S5",
+      "subjectName": "Database Management Systems",
+      "subjectCode": "DEMO-DBMS",
+      "path": "materials/2026-2027/CSE/S5/database-management-systems/"
+    },
+    {
+      "id": "2026-2027-cse-s3-ds",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S3",
+      "subjectName": "Data Structures",
+      "subjectCode": "DEMO-DS",
+      "path": "materials/2026-2027/CSE/S3/data-structures/"
+    },
+    {
+      "id": "2025-2026-cse-s4-os",
+      "academicYear": "2025-2026",
+      "branch": "CSE",
+      "semester": "S4",
+      "subjectName": "Operating Systems",
+      "subjectCode": "DEMO-OS",
+      "path": "materials/2025-2026/CSE/S4/operating-systems/"
+    }
+  ]
+}

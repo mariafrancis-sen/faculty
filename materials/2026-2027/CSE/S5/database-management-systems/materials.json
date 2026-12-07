@@ -1,0 +1,56 @@
+{
+  "materials": [
+    {
+      "title": "Module 1 Lecture Notes",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Lecture Notes",
+      "file": "modules/module-01/lecture-notes.md",
+      "description": "Sample introduction to databases. (Demo)"
+    },
+    {
+      "title": "Relational Model Summary",
+      "category": "modules",
+      "module": "module-02",
+      "type": "Module Summary",
+      "file": "modules/module-02/relational-model.md",
+      "description": "Short summary of relational concepts. (Demo)"
+    },
+    {
+      "title": "Module 3 SQL Practice",
+      "category": "modules",
+      "module": "module-03",
+      "type": "Sample Program",
+      "file": "modules/module-03/sql-practice.sql",
+      "description": "Demo SQL script for practice. (Demo)"
+    },
+    {
+      "title": "Assignment 1",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Practice questions on database basics. (Demo)"
+    },
+    {
+      "title": "Student Table Example",
+      "category": "sample-programs",
+      "type": "Sample Program",
+      "file": "sample-programs/student-table.sql",
+      "description": "Creates and queries a small table. (Demo)"
+    },
+    {
+      "title": "Reading List (placeholder)",
+      "category": "references",
+      "type": "Reference",
+      "file": "references/reading-list.txt",
+      "description": "Add your reference books here. (Demo)"
+    },
+    {
+      "title": "Syllabus (placeholder)",
+      "category": "syllabus",
+      "type": "Syllabus",
+      "file": "syllabus/syllabus-note.md",
+      "description": "Replace with the official syllabus. (Demo)"
+    }
+  ]
+}

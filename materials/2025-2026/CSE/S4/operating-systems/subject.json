@@ -1,0 +1,24 @@
+{
+  "subjectName": "Operating Systems",
+  "subjectCode": "DEMO-OS",
+  "academicYear": "2025-2026",
+  "branch": "CSE",
+  "semester": "S4",
+  "scheme": "Demo scheme (replace with your curriculum scheme)",
+  "description": "Demonstration archived subject. Replace this with your actual subject details in subject.json.",
+  "demo": true,
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Module 1"
+    },
+    {
+      "id": "module-02",
+      "name": "Module 2"
+    },
+    {
+      "id": "module-03",
+      "name": "Module 3"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "subjectName": "Data Structures",
+  "subjectCode": "DEMO-DS",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S3",
+  "scheme": "Demo scheme (replace with your curriculum scheme)",
+  "description": "Demonstration subject. Replace this with your actual subject details in subject.json.",
+  "demo": true,
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Module 1"
+    },
+    {
+      "id": "module-02",
+      "name": "Module 2"
+    },
+    {
+      "id": "module-03",
+      "name": "Module 3"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "subjectName": "Database Management Systems",
+  "subjectCode": "DEMO-DBMS",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S5",
+  "scheme": "Demo scheme (replace with your curriculum scheme)",
+  "description": "Demonstration subject. Replace this with your actual subject details in subject.json.",
+  "demo": true,
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Module 1"
+    },
+    {
+      "id": "module-02",
+      "name": "Module 2"
+    },
+    {
+      "id": "module-03",
+      "name": "Module 3"
+    },
+    {
+      "id": "module-04",
+      "name": "Module 4"
+    },
+    {
+      "id": "module-05",
+      "name": "Module 5"
+    }
+  ]
+}

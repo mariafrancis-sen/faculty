@@ -1,0 +1,3 @@
+Demonstration material.
+1. What is a data structure? Give two examples.
+2. Write the push and pop operations of a stack.
